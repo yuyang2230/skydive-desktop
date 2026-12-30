@@ -1,0 +1,30 @@
+{
+  "name": "skydive",
+  "version": "0.5.0",
+  "description": "Skydive-style one-sentence computer control: goal in, agent watches the screen, acts and verifies. 对标 OpenAI Skydive 的一句话操控电脑。",
+  "description_i18n": {
+    "en": "One-sentence computer control: give a goal, the agent sees the screen, plans, acts and verifies with safety gates and interrupt support.",
+    "zh-CN": "一句话操控电脑：给目标不看步骤，代理自己看屏、拆步、操作、验证；危险动作有确认闸，随时可打断，越用越快的缓存剧本。"
+  },
+  "author": {
+    "name": "rbtyy"
+  },
+  "homepage": "https://github.com/yuyang2230",
+  "repository": "https://github.com/yuyang2230/skydive-desktop",
+  "license": "MIT",
+  "keywords": [
+    "computer-use",
+    "desktop-agent",
+    "skydive",
+    "voice-control",
+    "automation"
+  ],
+  "skills": "skills",
+  "mcpServers": {
+    "skydive-daemon": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/mcp-server/server.mjs"],
+      "env": {}
+    }
+  }
+}
